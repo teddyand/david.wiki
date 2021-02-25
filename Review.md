@@ -1,1 +1,1 @@
-[徐渭－－兰花　](xuweiziteng.jpg)
+[徐渭－－兰花　](https://raw.githubusercontent.com/wiki/teddyand/david/xuweiziteng.jpg)
