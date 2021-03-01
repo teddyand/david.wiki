@@ -1,8 +1,0 @@
-source 'http://gems.ruby-china.com/'    #'https://rubygems.org'
-gem 'sinatra'    ,'1.4.5'
-#gem 'sinatra',:git => 'git@github.com:sinatra/sinatra.git'
-gem 'gollum-lib','4.1.0'
-#ugem 'charlock_holmes','0.7.6'
-gem 'rubyzip','1.1.7'
-#gem 'zip-zip'
-gem 'rugged','1.1.0'
