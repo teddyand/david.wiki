@@ -1,13 +1,13 @@
 ## Review Images
 
-### 徐渭--兰花.jpg 
-[[images/5a0f54d65b53ccc17b14e017fe9caf34e237560b/徐渭--兰花.jpg]]
+### bada1.jpg 
+[[images/50358bacec44a87c0c33dab2677a2d06815f176e/bada1.jpg]]
 
-### 徐渭--竹笋石图.jpg 
-[[images/5a0f54d65b53ccc17b14e017fe9caf34e237560b/徐渭--竹笋石图.jpg]]
+### xuweiliushi.jpg 
+[[images/50358bacec44a87c0c33dab2677a2d06815f176e/xuweiliushi.jpg]]
 
-### 徐渭--紫藤.jpg 
-[[images/5a0f54d65b53ccc17b14e017fe9caf34e237560b/徐渭--紫藤.jpg]]
+### xuweiziteng.jpg 
+[[images/50358bacec44a87c0c33dab2677a2d06815f176e/xuweiziteng.jpg]]
 
-[Prior revision (only when viewing history)](#<Rugged::Commit:0x0b30baa0>)
+[Prior revision (only when viewing history)](#<Rugged::Commit:0x0b2493d8>)
 
