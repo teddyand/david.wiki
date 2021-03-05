@@ -5,5 +5,5 @@
 [徐渭花和瓶](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭花和瓶.jpg)
 [徐渭－菊](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭菊.jpg)
 
-[徐渭-榴食](https://raw.githubusercontent.com/wiki/teddyand/david/xuweiliushi.jpg）
+[石榴](https://raw.githubusercontent.com/wiki/teddyand/david/xuweiliushi.jpg）
 [八大-扇](https://raw.githubusercontent.com/wiki/teddyand/david/bada1.jpg)
