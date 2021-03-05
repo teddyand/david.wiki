@@ -4,6 +4,5 @@
 [徐渭－酒](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭-酒.jpg)
 [徐渭花和瓶](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭花和瓶.jpg)
 [徐渭－菊](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭菊.jpg)
-
-[石榴](https://raw.githubusercontent.com/wiki/teddyand/david/xuweiliushi.jpg）
+[石榴]（https://raw.githubusercontent.com/wiki/teddyand/david/bada1.jpg）
 [八大-扇](https://raw.githubusercontent.com/wiki/teddyand/david/bada1.jpg)
