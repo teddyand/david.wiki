@@ -5,4 +5,4 @@
 [徐渭花和瓶](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭花和瓶.jpg)
 [徐渭－菊](https://raw.githubusercontent.com/wiki/teddyand/david/徐渭菊.jpg)
 [石榴](https://raw.githubusercontent.com/wiki/teddyand/david/bada1.jpg)
-[八大-扇](https://github.com/wiki/teddyand/david/cce9b15bd42f215b91e37e2e5200da28631791fc-bada1.jpg)
+[八大-扇](https://github.com/wiki/teddyand/david/cce9b15bd42f215b91e37e2e5200da28631791fc/bada1.jpg)
